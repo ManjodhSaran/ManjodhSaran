@@ -53,7 +53,7 @@
 | 🎓 | **SuperSchool.org** | School management for a Florida school supporting children with special needs | React Native build, both stores | [App Store](https://apps.apple.com/us/app/superschool-org/id6738075202) · [Play](https://play.google.com/store/apps/details?id=com.superschool) |
 | 🛍️ | **Offingo** | Coupon platform for offline fashion stores: shopper app, store-owner app, website, CRM and admin | Lead full-stack developer and sole technical owner, 2022–24 | [Play (archived)](https://web.archive.org/web/20240522103742/https://play.google.com/store/apps/details?id=com.offingo) |
 | 🥕 | **CarrotGain** | Appreciation and rewards platform with business and admin dashboards | Lead developer as an intern, 2021–22 | [Site (archived)](https://web.archive.org/web/20211226205246/https://www.carrotgain.com/) |
-| 🤖 | **Algo trading system** | MT5 execution bot: indicator porting, honest-cost backtesting, live since Aug 2026 | Everything | NDA |
+| 🤖 | **Algo trading system** | MT5 execution bot: indicator porting, honest-cost backtesting, live since Aug 2026 | Sole developer | NDA |
 | 💪 | **Fit 4 Life** · 🧪 **Lab Reports Pro** · 🚿 **Luxe Wash** | Fitness tracking · AI lab-report analysis · a car-wash business site | Client builds | |
 
 <sub>Trading system source is under client NDA. Happy to talk architecture, not code.</sub>
@@ -114,6 +114,16 @@ Six of LinkedIn's daily puzzles with unlimited practice, every one generated wit
 Nine XAUUSD scalping bots, 200+ live trades, one made money. Every "smart" feature made things worse. [What I learned →](https://manjodh.org/blog/9-trading-bots-48-hours-what-worked)
 
 `MQL5` `MetaTrader 5`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🚛 Desi Games
+Quick browser games with no install. First one live: Desi Trucker. [Play →](https://games.manjodh.org) · [Source →](https://github.com/ClaudeGames-ms/games.manjodh.org)
+
+`HTML` `CSS` `Vercel`
 
 </td>
 </tr>
